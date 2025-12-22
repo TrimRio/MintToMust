@@ -1,0 +1,35 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    font-family: sans-serif;
+}
+
+.tabs {
+    margin-bottom: 10px;
+}
+
+button {
+    margin-right: 5px;
+    padding: 8px 12px;
+}
+
+.tab-content {
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+line {
+    stroke: red;
+}
+
+svg text {
+     font-family: Helvetica;
+     font-size: 12px;
+     fill: #444;
+}
+
+/*path {*/
+/*    stroke: green;*/
+/*    fill: none;*/
+/*    stroke-width: 2px;*/
+/*}*/

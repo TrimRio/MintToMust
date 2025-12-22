@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Discogging with Friends</title>
+    <link rel="stylesheet" type="text/css" href="style.css" >
+    <script type="text/javascript" src="d3.v7.js"></script>
+</head>
+<body>
+    <nav class="tabs">
+        <button onclick="showTab('tab1')">Upload Collection</button>
+        <button onclick="showTab('tab2')">Compare Collections</button>
+        <button onclick="showTab('tab3')">Network</button>
+        <button onclick="showTab('tab4')">Value</button>
+        <button onclick="showTab('tab5')">Shuffle</button>
+    </nav>
+
+    <div id="tab1" class="tab-content"></div>
+    <div id="tab2" class="tab-content" style="display:none;"></div>
+    <div id="tab3" class="tab-content" style="display:none;"></div>
+    <div id="tab4" class="tab-content" style="display:none;"></div>
+    <div id="tab5" class="tab-content" style="display:none;"></div>
+
+    <script type="module" src="js/main.js"></script>
+
+<!-- For tooltip feature -->
+<!--<div  id = "tooltip" style = "position:absolute; background:#fff; border: 1px solid #ccc; padding:4px 8px; pointer-events:none; opacity:0;"></div>-->
+
+</body>
+
+</html>
